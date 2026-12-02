@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberline — Lantern Grand Prix</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+
+  <div id="hud">
+    <div id="hud-top">
+      <div class="hud-box" id="hud-lap">LAP 1/3</div>
+      <div class="hud-box" id="hud-place">1st / 4</div>
+      <div class="hud-box" id="hud-time">0:00.000</div>
+    </div>
+    <div id="hud-speedbox">
+      <div id="hud-speed">0</div>
+      <div id="hud-speed-unit">km/h</div>
+      <div id="hud-boost"><span></span><span></span><span></span></div>
+      <div id="hud-boost-label">BOOST — pass lantern gates</div>
+      <div id="hud-best">BEST --:--.---</div>
+    </div>
+    <div id="hud-board"></div>
+    <div id="hud-warn"></div>
+  </div>
+
+  <div id="banner" style="display:none">
+    <div id="banner-title"></div>
+    <div id="banner-sub"></div>
+  </div>
+
+  <div id="title-screen">
+    <div class="panel">
+      <h1>EMBERLINE</h1>
+      <h2>Lantern Grand Prix &middot; Ember Coast Circuit</h2>
+      <p>Three laps around the lantern-lit coast at dusk. Thread the glowing
+      <b>lantern gates</b> to charge your boost, brake early for the cliff
+      hairpin, and mind the <b>rain squall</b> drifting around the circuit —
+      it steals your grip. Beat Mira, Bram and Sable to the chequered line.</p>
+      <p class="controls">
+        <b>&uarr;/W</b> accelerate &nbsp; <b>&darr;/S</b> brake &middot; reverse<br>
+        <b>&larr;/&rarr; or A/D</b> steer &nbsp; <b>SPACE</b> boost<br>
+        <b>P</b> pause &nbsp; <b>M</b> mute &nbsp; <b>R</b> restart
+      </p>
+      <button id="btn-start">START RACE</button>
+      <p class="fine">or press Enter &middot; 3 laps &middot; 4 cars &middot; first across the line wins</p>
+    </div>
+  </div>
+
+  <div id="results-screen" style="display:none">
+    <div class="panel">
+      <h1 id="results-place">1st PLACE</h1>
+      <h2>Ember Coast Circuit — race complete</h2>
+      <p id="results-time"></p>
+      <div id="results-list"></div>
+      <button id="btn-again">RACE AGAIN</button>
+      <p class="fine">or press Enter</p>
+    </div>
+  </div>
+
+  <div id="pause-screen" style="display:none">
+    <div class="panel">
+      <h1>PAUSED</h1>
+      <p>Press P to keep racing.</p>
+    </div>
+  </div>
+
+  <button id="btn-mute" title="Mute (M)">&#128266;</button>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
